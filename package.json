@@ -1,0 +1,12 @@
+﻿{
+  "name": "ciphermesh-p2p",
+  "version": "4.0.0",
+  "description": "Zero-Trust Decentralized P2P Encrypted Messenger & File Vault (Ed25519 + ECDH + AES-256-GCM)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "cli": "node node.js"
+  },
+  "keywords": ["p2p", "cryptography", "ed25519", "ecdh", "aes-256-gcm", "zero-trust", "nodejs"],
+  "license": "MIT"
+}

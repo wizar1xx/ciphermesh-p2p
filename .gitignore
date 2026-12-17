@@ -1,0 +1,4 @@
+﻿node_modules/
+received_*
+.DS_Store
+*.log
